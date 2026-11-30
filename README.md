@@ -21,7 +21,7 @@ List of bots and mods for Geometry Dash.
 | [Echo](https://echogd.com/download) | `v2.3.0-beta.4` | Закрытый | Бесплатно |
 | [Xenon](https://xenon.baleszka.dev/) | `v1.0.0-alpha.21` | Открытый | Бесплатно |
 | [Vbot](https://github.com/Vbot-Macro/Vbot) | `v1.0.0-alpha` | Открытый | Бесплатно |
-| [xyzBot](https://malikisherenot.github.io/xyzBot-website/) | `v2.0.0` | Открытый | Бесплатно |
+| [xyzBot](https://malikisherenot.github.io/xyzBot-website/) | `v2.1.0` | Открытый | Бесплатно |
 | [xdNako](https://github.com/CamelliaOffical/XDBot-2.7) | `v2.7.8` | Закрытый | Бесплатно |
 | [Ivy](https://discord.gg/um9PszU894) | `v0.5.0` | Закрытый | Доступ через Discord |
 | [Astral](https://astral-bot.com/download/) | `v1.3.0-beta` | Закрытый | Бесплатно |
@@ -48,7 +48,7 @@ List of bots and mods for Geometry Dash.
 | [Echo](https://echogd.com/download) | `v2.3.0-beta.4` | Closed | Free |
 | [Xenon](https://xenon.baleszka.dev/) | `v1.0.0-alpha.21` | Open | Free |
 | [Vbot](https://github.com/Vbot-Macro/Vbot) | `v1.0.0-alpha` | Open | Free |
-| [xyzBot](https://malikisherenot.github.io/xyzBot-website/) | `v2.0.0` | Open | Free |
+| [xyzBot](https://malikisherenot.github.io/xyzBot-website/) | `v2.1.0` | Open | Free |
 | [xdNako](https://github.com/CamelliaOffical/XDBot-2.7) | `v2.7.8` | Closed | Free |
 | [Ivy](https://discord.gg/um9PszU894) | `v0.5.0` | Closed | Discord access required |
 | [Astral](https://astral-bot.com/download/) | `v1.3.0-beta` | Closed | Free |
