@@ -9,12 +9,12 @@ List of bots and mods for Geometry Dash.
 
 | Название | Версия | Исходный код | Цена / доступ |
 |---|---:|---|---:|
-| [Silicate](https://geode-sdk.org/mods/peony.silicate) | `v1.1.4` | Закрытый | Бесплатно |
+| [Silicate](https://geode-sdk.org/mods/peony.silicate) | `v1.1.5` | Закрытый | Бесплатно |
 | [ToastyReplay (Free)](https://toastyreplay.xyz/#pricing) | `v2.2.5` | Открытый | Бесплатно |
 | [GDH](https://geode-sdk.org/mods/tobyadd.gdh) | `v5.1.0-beta.7` | Открытый | Бесплатно |
 | [EclipseMenu](https://geode-sdk.org/mods/eclipse.eclipse-menu) | `v1.10.2` | Открытый | Бесплатно |
 | [zBot (Free)](https://geode-sdk.org/mods/fig.zbot) | `v3.0.0-beta.12` | Открытый | Бесплатно |
-| [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.65` | Открытый | Бесплатно |
+| [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.7` | Открытый | Бесплатно |
 | [Neverhook](https://github.com/DeMaxi1337/Neverhook) | `v2.0.7-beta` | Открытый | Бесплатно |
 | [GucciBot](https://github.com/Nigelx1/GucciBot) | `v2.0.2` | Открытый | Бесплатно |
 | [XENIA](https://github.com/noxoraid/XeniaHack) | `v0.8.0` | Открытый | Бесплатно |
@@ -36,12 +36,12 @@ List of bots and mods for Geometry Dash.
 
 | Name | Version | Source code | Price / access |
 |---|---:|---|---:|
-| [Silicate](https://geode-sdk.org/mods/peony.silicate) | `v1.1.4` | Closed | Free |
+| [Silicate](https://geode-sdk.org/mods/peony.silicate) | `v1.1.5` | Closed | Free |
 | [ToastyReplay (Free)](https://toastyreplay.xyz/#pricing) | `v2.2.5` | Open | Free |
 | [GDH](https://geode-sdk.org/mods/tobyadd.gdh) | `v5.1.0-beta.7` | Open | Free |
 | [EclipseMenu](https://geode-sdk.org/mods/eclipse.eclipse-menu) | `v1.10.2` | Open | Free |
 | [zBot (Free)](https://geode-sdk.org/mods/fig.zbot) | `v3.0.0-beta.12` | Open | Free |
-| [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.65` | Open | Free |
+| [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.7` | Open | Free |
 | [Neverhook](https://github.com/DeMaxi1337/Neverhook) | `v2.0.7-beta` | Open | Free |
 | [GucciBot](https://github.com/Nigelx1/GucciBot) | `v2.0.2` | Open | Free |
 | [XENIA](https://github.com/noxoraid/XeniaHack) | `v0.8.0` | Open | Free |
