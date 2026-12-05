@@ -22,6 +22,7 @@ List of bots and mods for Geometry Dash.
 | [Xenon](https://xenon.baleszka.dev/) | `v1.0.0-alpha.21` | Открытый | Бесплатно |
 | [Vbot](https://github.com/Vbot-Macro/Vbot) | `v1.0.0-alpha` | Открытый | Бесплатно |
 | [xyzBot](https://malikisherenot.github.io/xyzBot-website/) | `v2.1.0` | Открытый | Бесплатно |
+| [Jade Lite](https://jademod.org/jade-lite) | `v1.1.2` | Закрытый | Бесплатно |
 | [xdNako](https://github.com/CamelliaOffical/XDBot-2.7) | `v2.7.8` | Закрытый | Бесплатно |
 | [Ivy](https://discord.gg/um9PszU894) | `v0.5.0` | Закрытый | Доступ через Discord |
 | [Astral](https://astral-bot.com/download/) | `v1.3.1-beta` | Закрытый | Бесплатно |
@@ -49,6 +50,7 @@ List of bots and mods for Geometry Dash.
 | [Xenon](https://xenon.baleszka.dev/) | `v1.0.0-alpha.21` | Open | Free |
 | [Vbot](https://github.com/Vbot-Macro/Vbot) | `v1.0.0-alpha` | Open | Free |
 | [xyzBot](https://malikisherenot.github.io/xyzBot-website/) | `v2.1.0` | Open | Free |
+| [Jade Lite](https://jademod.org/jade-lite) | `v1.1.2` | Open | Free |
 | [xdNako](https://github.com/CamelliaOffical/XDBot-2.7) | `v2.7.8` | Closed | Free |
 | [Ivy](https://discord.gg/um9PszU894) | `v0.5.0` | Closed | Discord access required |
 | [Astral](https://astral-bot.com/download/) | `v1.3.1-beta` | Closed | Free |
