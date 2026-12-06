@@ -11,7 +11,7 @@ List of bots and mods for Geometry Dash.
 |---|---:|---|---:|
 | [Silicate](https://geode-sdk.org/mods/peony.silicate) | `v1.1.5` | Закрытый | Бесплатно |
 | [ToastyReplay (Free)](https://toastyreplay.xyz/#pricing) | `v2.2.5` | Открытый | Бесплатно |
-| [GDH](https://geode-sdk.org/mods/tobyadd.gdh) | `v5.1.0-beta.8` | Открытый | Бесплатно |
+| [GDH](https://geode-sdk.org/mods/tobyadd.gdh) | `v5.1.0-beta.9` | Открытый | Бесплатно |
 | [EclipseMenu](https://geode-sdk.org/mods/eclipse.eclipse-menu) | `v1.10.2` | Открытый | Бесплатно |
 | [zBot (Free)](https://geode-sdk.org/mods/fig.zbot) | `v3.0.0-beta.12` | Открытый (Public archive) | Бесплатно |
 | [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.71` | Открытый | Бесплатно |
@@ -38,7 +38,7 @@ List of bots and mods for Geometry Dash.
 |---|---:|---|---:|
 | [Silicate](https://geode-sdk.org/mods/peony.silicate) | `v1.1.5` | Closed | Free |
 | [ToastyReplay (Free)](https://toastyreplay.xyz/#pricing) | `v2.2.5` | Open (Public archive) | Free |
-| [GDH](https://geode-sdk.org/mods/tobyadd.gdh) | `v5.1.0-beta.8` | Open | Free |
+| [GDH](https://geode-sdk.org/mods/tobyadd.gdh) | `v5.1.0-beta.9` | Open | Free |
 | [EclipseMenu](https://geode-sdk.org/mods/eclipse.eclipse-menu) | `v1.10.2` | Open | Free |
 | [zBot (Free)](https://geode-sdk.org/mods/fig.zbot) | `v3.0.0-beta.12` | Open | Free |
 | [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.71` | Open | Free |
