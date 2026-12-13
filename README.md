@@ -28,7 +28,7 @@ List of bots and mods for Geometry Dash.
 | [ToastyReplay (Pro)](https://toastyreplay.xyz/#pricing) | `v3.5.2+` | Закрытый | $3 / месяц или $15 навсегда |
 | [zBot (Pro)](https://zbot.figmentcoding.me/) | Неизвестна | Закрытый | $4.00 |
 | [ծbot](https://tcbot.pro/#pricing) | `v1.0.0+` | Закрытый | 899 ₽ |
-| [MegaHack](https://absolllute.com/store) | `v9.2.3+` | Закрытый | $5.99 |
+| [MegaHack](https://absolllute.com/store) | `v9.3.0+` | Закрытый | $5.99 |
 | [Grape](https://discord.gg/gqUxMXKQFE) | `v1.51` | Закрытый | Доступ через Discord |
 | [iCreatePro](https://icreate.pro/) | `v6.10.1+` | Закрытый | $6.00 |
 
@@ -55,6 +55,6 @@ List of bots and mods for Geometry Dash.
 | [ToastyReplay (Pro)](https://toastyreplay.xyz/#pricing) | `v3.5.2+` | Closed | $3 / month or $15 lifetime |
 | [zBot (Pro)](https://zbot.figmentcoding.me/) | Unknown | Closed | $4.00 |
 | [ծbot](https://tcbot.pro/#pricing) | `v1.0.0+` | Closed | 899 ₽ |
-| [MegaHack](https://absolllute.com/store) | `v9.2.3+` | Closed | $5.99 |
+| [MegaHack](https://absolllute.com/store) | `v9.3.0+` | Closed | $5.99 |
 | [Grape](https://discord.gg/gqUxMXKQFE) | `v1.51` | Closed | Discord access required |
 | [iCreatePro](https://icreate.pro/) | `v6.10.1+` | Closed | $6.00 |
