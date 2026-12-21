@@ -14,14 +14,14 @@ List of bots and mods for Geometry Dash.
 | [GDH](https://geode-sdk.org/mods/tobyadd.gdh) | `v5.1.0-beta.11` | Открытый | Бесплатно |
 | [EclipseMenu](https://geode-sdk.org/mods/eclipse.eclipse-menu) | `v1.10.2` | Открытый | Бесплатно |
 | [zBot (Free)](https://geode-sdk.org/mods/fig.zbot) | `v3.0.0-beta.13` | Открытый | Бесплатно |
-| [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.8` | Открытый | Бесплатно |
+| [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.82` | Открытый | Бесплатно |
 | [Neverhook](https://github.com/DeMaxi1337/Neverhook) | `v2.0.7-beta` | Открытый | Бесплатно |
 | [GucciBot](https://github.com/Nigelx1/GucciBot) | `v2.0.2` | Открытый | Бесплатно |
 | [Echo](https://echogd.com/download) | `v2.4.5` | Закрытый | Бесплатно |
 | [Xenon](https://xenon.baleszka.dev) | `v1.0.0-alpha.21` | Открытый | Бесплатно |
 | [Vbot](https://github.com/Vbot-Macro/Vbot) | `v1.0.0-alpha` | Открытый | Бесплатно |
-| [xyzBot](https://malikisherenot.github.io/xyzBot-website) | `v2.1.0` | Открытый | Бесплатно |
-| [Jade Lite](https://jademod.org/jade-lite) | `v1.1.9` | Закрытый | Бесплатно |
+| [xyzBot](https://malikisherenot.github.io/xyzBot-website) | `v2.2.0` | Открытый | Бесплатно |
+| [Jade Lite](https://jademod.org/jade-lite) | `v1.2.0` | Закрытый | Бесплатно |
 | [xdNako](https://github.com/CamelliaOffical/XDBot-2.7) | `v2.7.8` | Закрытый (Public archive) | Бесплатно |
 | [Ivy](https://discord.gg/um9PszU894) | `v0.5.0` | Закрытый | Доступ через Discord |
 | [Astral](https://astral-bot.com/download) | `v1.3.1-beta` | Закрытый | Бесплатно |
@@ -41,14 +41,14 @@ List of bots and mods for Geometry Dash.
 | [GDH](https://geode-sdk.org/mods/tobyadd.gdh) | `v5.1.0-beta.11` | Open | Free |
 | [EclipseMenu](https://geode-sdk.org/mods/eclipse.eclipse-menu) | `v1.10.2` | Open | Free |
 | [zBot (Free)](https://geode-sdk.org/mods/fig.zbot) | `v3.0.0-beta.13` | Open | Free |
-| [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.8` | Open | Free |
+| [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.82` | Open | Free |
 | [Neverhook](https://github.com/DeMaxi1337/Neverhook) | `v2.0.7-beta` | Open | Free |
 | [GucciBot](https://github.com/Nigelx1/GucciBot) | `v2.0.2` | Open | Free |
 | [Echo](https://echogd.com/download) | `v2.4.5` | Closed | Free |
 | [Xenon](https://xenon.baleszka.dev) | `v1.0.0-alpha.21` | Open | Free |
 | [Vbot](https://github.com/Vbot-Macro/Vbot) | `v1.0.0-alpha` | Open | Free |
-| [xyzBot](https://malikisherenot.github.io/xyzBot-website) | `v2.1.0` | Open | Free |
-| [Jade Lite](https://jademod.org/jade-lite) | `v1.1.9` | Closed | Free |
+| [xyzBot](https://malikisherenot.github.io/xyzBot-website) | `v2.2.0` | Open | Free |
+| [Jade Lite](https://jademod.org/jade-lite) | `v1.2.0` | Closed | Free |
 | [xdNako](https://github.com/CamelliaOffical/XDBot-2.7) | `v2.7.8` | Closed (Public archive) | Free |
 | [Ivy](https://discord.gg/um9PszU894) | `v0.5.0` | Closed | Discord access required |
 | [Astral](https://astral-bot.com/download) | `v1.3.1-beta` | Closed | Free |
