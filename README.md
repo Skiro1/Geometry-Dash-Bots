@@ -23,7 +23,7 @@ List of bots and mods for Geometry Dash.
 | [xyzBot](https://malikisherenot.github.io/xyzBot-website) | `v2.2.0` | Открытый | Бесплатно |
 | [Jade Lite](https://jademod.org/jade-lite) | `v1.2.0` | Закрытый | Бесплатно |
 | [xdNako](https://github.com/CamelliaOffical/XDBot-2.7) | `v2.7.8` | Закрытый (Public archive) | Бесплатно |
-| [Ivy](https://discord.gg/um9PszU894) | `v0.5.0` | Закрытый | Доступ через Discord |
+| [Ivy](https://ivy-bot.pages.dev/) | `v0.5.0` | Закрытый | Бесплатно |
 | [Astral](https://astral-bot.com/download) | `v1.3.1-beta` | Закрытый | Бесплатно |
 | [ToastyReplay (Pro)](https://toastyreplay.xyz/#pricing) | `v3.5.2+` | Закрытый | $3 / месяц или $15 навсегда |
 | [zBot (Pro)](https://zbot.figmentcoding.me) | Неизвестна | Закрытый | $4.00 |
@@ -50,7 +50,7 @@ List of bots and mods for Geometry Dash.
 | [xyzBot](https://malikisherenot.github.io/xyzBot-website) | `v2.2.0` | Open | Free |
 | [Jade Lite](https://jademod.org/jade-lite) | `v1.2.0` | Closed | Free |
 | [xdNako](https://github.com/CamelliaOffical/XDBot-2.7) | `v2.7.8` | Closed (Public archive) | Free |
-| [Ivy](https://discord.gg/um9PszU894) | `v0.5.0` | Closed | Discord access required |
+| [Ivy](https://ivy-bot.pages.dev/) | `v0.5.0` | Closed | Free |
 | [Astral](https://astral-bot.com/download) | `v1.3.1-beta` | Closed | Free |
 | [ToastyReplay (Pro)](https://toastyreplay.xyz/#pricing) | `v3.5.2+` | Closed | $3 / month or $15 lifetime |
 | [zBot (Pro)](https://zbot.figmentcoding.me) | Unknown | Closed | $4.00 |
