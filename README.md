@@ -20,7 +20,6 @@ List of bots and mods for Geometry Dash.
 | [GucciBot](https://github.com/Nigelx1/GucciBot) | `v2.1` | Открытый | Бесплатно |
 | [Echo](https://echogd.com/download) | `v2.4.5` | Закрытый | Бесплатно |
 | [Xenon](https://xenon.baleszka.dev) | `v1.0.0-alpha.21` | Открытый | Бесплатно |
-| [Vbot](https://github.com/Vbot-Macro/Vbot) | `v1.0.0-alpha` | Открытый | Бесплатно |
 | [xyzBot](https://malikisherenot.github.io/xyzBot-website) | `v2.2.0` | Открытый | Бесплатно |
 | [Jade Lite](https://jademod.org/jade-lite) | `v1.2.0` | Закрытый | Бесплатно |
 | [xdNako](https://github.com/CamelliaOffical/XDBot-2.7) | `v2.7.8` | Закрытый (Public archive) | Бесплатно |
@@ -48,7 +47,6 @@ List of bots and mods for Geometry Dash.
 | [GucciBot](https://github.com/Nigelx1/GucciBot) | `v2.1` | Open | Free |
 | [Echo](https://echogd.com/download) | `v2.4.5` | Closed | Free |
 | [Xenon](https://xenon.baleszka.dev) | `v1.0.0-alpha.21` | Open | Free |
-| [Vbot](https://github.com/Vbot-Macro/Vbot) | `v1.0.0-alpha` | Open | Free |
 | [xyzBot](https://malikisherenot.github.io/xyzBot-website) | `v2.2.0` | Open | Free |
 | [Jade Lite](https://jademod.org/jade-lite) | `v1.2.0` | Closed | Free |
 | [xdNako](https://github.com/CamelliaOffical/XDBot-2.7) | `v2.7.8` | Closed (Public archive) | Free |
