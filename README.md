@@ -15,7 +15,7 @@ List of bots and mods for Geometry Dash.
 | [GDH](https://geode-sdk.org/mods/tobyadd.gdh) | `v5.1.0-beta.13` | Открытый | Бесплатно |
 | [EclipseMenu](https://geode-sdk.org/mods/eclipse.eclipse-menu) | `v1.10.2` | Открытый | Бесплатно |
 | [zBot (Free)](https://geode-sdk.org/mods/fig.zbot) | `v3.0.0-beta.14` | Открытый | Бесплатно |
-| [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.85` | Открытый | Бесплатно |
+| [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.86` | Открытый | Бесплатно |
 | [Neverhook](https://github.com/DeMaxi1337/Neverhook) | `v2.0.7-beta` | Открытый | Бесплатно |
 | [GucciBot](https://github.com/Nigelx1/GucciBot) | `v2.1` | Открытый | Бесплатно |
 | [Echo](https://echogd.com/download) | `v2.4.5` | Закрытый | Бесплатно |
@@ -42,7 +42,7 @@ List of bots and mods for Geometry Dash.
 | [GDH](https://geode-sdk.org/mods/tobyadd.gdh) | `v5.1.0-beta.13` | Open | Free |
 | [EclipseMenu](https://geode-sdk.org/mods/eclipse.eclipse-menu) | `v1.10.2` | Open | Free |
 | [zBot (Free)](https://geode-sdk.org/mods/fig.zbot) | `v3.0.0-beta.14` | Open | Free |
-| [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.85` | Open | Free |
+| [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.86` | Open | Free |
 | [Neverhook](https://github.com/DeMaxi1337/Neverhook) | `v2.0.7-beta` | Open | Free |
 | [GucciBot](https://github.com/Nigelx1/GucciBot) | `v2.1` | Open | Free |
 | [Echo](https://echogd.com/download) | `v2.4.5` | Closed | Free |
