@@ -18,7 +18,7 @@ List of bots and mods for Geometry Dash.
 | [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.86` | Открытый | Бесплатно |
 | [Neverhook](https://github.com/DeMaxi1337/Neverhook) | `v2.0.7-beta` | Открытый | Бесплатно |
 | [GucciBot](https://github.com/Nigelx1/GucciBot) | `v2.1` | Открытый | Бесплатно |
-| [Echo](https://echogd.com/download) | `v2.4.5` | Закрытый | Бесплатно |
+| [Echo](https://echogd.com/download) | `v2.5.0` | Закрытый | Бесплатно |
 | [Xenon](https://xenon.baleszka.dev) | `v1.0.0-alpha.21` | Открытый | Бесплатно |
 | [xyzBot](https://malikisherenot.github.io/xyzBot-website) | `v2.2.0` | Открытый | Бесплатно |
 | [Jade Lite](https://jademod.org/jade-lite) | `v1.2.0` | Закрытый | Бесплатно |
@@ -45,7 +45,7 @@ List of bots and mods for Geometry Dash.
 | [skkBot](https://github.com/Skiro1/skkBot) | `v0.1.86` | Open | Free |
 | [Neverhook](https://github.com/DeMaxi1337/Neverhook) | `v2.0.7-beta` | Open | Free |
 | [GucciBot](https://github.com/Nigelx1/GucciBot) | `v2.1` | Open | Free |
-| [Echo](https://echogd.com/download) | `v2.4.5` | Closed | Free |
+| [Echo](https://echogd.com/download) | `v2.5.0` | Closed | Free |
 | [Xenon](https://xenon.baleszka.dev) | `v1.0.0-alpha.21` | Open | Free |
 | [xyzBot](https://malikisherenot.github.io/xyzBot-website) | `v2.2.0` | Open | Free |
 | [Jade Lite](https://jademod.org/jade-lite) | `v1.2.0` | Closed | Free |
